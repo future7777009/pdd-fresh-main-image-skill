@@ -1,0 +1,7 @@
+interface:
+  display_name: "拼多多生鲜主图"
+  short_description: "按参考图生成带防盗水印的生鲜电商爆款主图"
+  default_prompt: "Use $pdd-fresh-main-image to turn fresh produce reference photos and a logo into Pinduoduo main images."
+
+policy:
+  allow_implicit_invocation: true
